@@ -1,0 +1,15 @@
+header {
+  background: url('temple_background.jpg') no-repeat center center;
+  background-size: cover;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+}
+header img {
+  height: 60px;
+  margin-right: 15px;
+}
+header h1, header h3 {
+  text-shadow: 2px 2px 4px #000;
+}
